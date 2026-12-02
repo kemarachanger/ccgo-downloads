@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.6.0",
+  "version": "0.7.0",
   "platform": "darwin-arm64",
-  "url": "https://github.com/kemarachanger/ccgo-downloads/releases/download/v0.6.0/ccgo-0.6.0-darwin-arm64.tar.gz.enc",
-  "encrypted_sha256": "890e319cdf3893c676e36f144afc263f1b7c87b85f4f80e6cb6e4f9da8d45edd",
-  "sha256": "c82a3cf0c15ba579a743fa5df7a27c2258608332cb8ee066247aa8fc675f0e0c",
+  "url": "https://github.com/kemarachanger/ccgo-downloads/releases/download/v0.7.0/ccgo-0.7.0-darwin-arm64.tar.gz.enc",
+  "encrypted_sha256": "5c0ee01c34ec225af73f84f0b85aa7989bbc96b4dacce5e9352c842b5efada37",
+  "sha256": "6efe746c03b837e0de7322f541aa48fc159680b117d5672b598acaf6a287abef",
   "format": "tar.gz"
 }
