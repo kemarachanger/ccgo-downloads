@@ -28,13 +28,13 @@ ccgo_download_install() (
   [[ $EUID -ne 0 ]] || die 'Run this installer as your normal user, without sudo.'
   # scripts/release.py rewrites these values together: the Apple silicon
   # package's pins, then each Linux processor's. Published assets are immutable.
-  version=0.7.0
-  expected=6efe746c03b837e0de7322f541aa48fc159680b117d5672b598acaf6a287abef
-  encrypted_expected=5c0ee01c34ec225af73f84f0b85aa7989bbc96b4dacce5e9352c842b5efada37
-  linux_amd64_expected=732d8d9c15cd2dc7b93eb923faa5c73c8f70705e48053a65bd3506b729a78b36
-  linux_amd64_encrypted_expected=eac5b629e257facbb1206b48346f718fdc53f176356f6dff0e82194479dad966
-  linux_arm64_expected=62be7f2f41e7fcdee833b1cdff04aaf5d9a7c58cf96726101680dcfdbe4a5b29
-  linux_arm64_encrypted_expected=9b4df2462b7648f549e0205a28f284f6d2dcd943d0293231965b3835131274d3
+  version=0.7.1
+  expected=d260787cfcdf767e9354a98124db51830db3fa1f3e1ab8e2ef774eb4c9cf102c
+  encrypted_expected=85543175ec01a482faf9d61c0304bb811847f3b55af4bd78b5e61927f30fe1ed
+  linux_amd64_expected=a3b541448e4dc1aece310b70601e1dc4becee22c73d908162f2689cb0ff87f72
+  linux_amd64_encrypted_expected=30a37b9cfa8c04311d5f3cc8194a1d4f0ecb4f56f7b2f69c97f029c3032ad5c8
+  linux_arm64_expected=8abd15e249fa91cbd8015904e88c51943ac17a7d8a161f0bee9c9aab4a90f04d
+  linux_arm64_encrypted_expected=081123fbb482ef29b13d0e3e58086473eb9a187ad15e348c8dffe1b5663b5b50
   case "$(uname -s)" in
     Darwin)
       os_version="$(sw_vers -productVersion)"

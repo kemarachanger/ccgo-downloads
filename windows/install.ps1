@@ -9,7 +9,7 @@ param([switch]$NoPath)
     try { $system = Get-CimInstance Win32_OperatingSystem } catch { }
     if ($system -and $env:CCGO_TEST_ALLOW_UNSUPPORTED_SETUP -ne '1' -and ($system.ProductType -ne 1 -or [int]$system.BuildNumber -lt 22000)) { throw 'ccgo needs Windows 11.' }
     $feed = 'https://raw.githubusercontent.com/kemarachanger/ccgo-downloads/main/updates/windows-amd64.json'
-    $expectedManifestHash = '95a105648301372b6140dfea01166cc9714e87c2465814f2fa2dbacb5a889825'
+    $expectedManifestHash = 'b5e5026195c3d5d512a1c84983c691c3f0bcc5d3979b70b600ca8119ea3c889b'
     $work = Join-Path ([IO.Path]::GetTempPath()) ('ccgo-download-' + [Guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory -Path $work | Out-Null
     $password = $null
