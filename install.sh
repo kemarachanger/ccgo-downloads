@@ -28,13 +28,13 @@ ccgo_download_install() (
   [[ $EUID -ne 0 ]] || die 'Run this installer as your normal user, without sudo.'
   # scripts/release.py rewrites these values together: the Apple silicon
   # package's pins, then each Linux processor's. Published assets are immutable.
-  version=0.7.1
-  expected=d260787cfcdf767e9354a98124db51830db3fa1f3e1ab8e2ef774eb4c9cf102c
-  encrypted_expected=85543175ec01a482faf9d61c0304bb811847f3b55af4bd78b5e61927f30fe1ed
-  linux_amd64_expected=a3b541448e4dc1aece310b70601e1dc4becee22c73d908162f2689cb0ff87f72
-  linux_amd64_encrypted_expected=30a37b9cfa8c04311d5f3cc8194a1d4f0ecb4f56f7b2f69c97f029c3032ad5c8
-  linux_arm64_expected=8abd15e249fa91cbd8015904e88c51943ac17a7d8a161f0bee9c9aab4a90f04d
-  linux_arm64_encrypted_expected=081123fbb482ef29b13d0e3e58086473eb9a187ad15e348c8dffe1b5663b5b50
+  version=0.8.0
+  expected=d8bcd168bc95dc2f4529854e0cf371b2216cd8043e2974775e96464ccaf46d7a
+  encrypted_expected=0fd568df4bb56bac8de7f583844c925bcf4540ca14a6e49b2a85f905abb818c4
+  linux_amd64_expected=fcc697f82f97424b65288bfcf594500c8d680f51d00ba1f1a80f677155faf7b7
+  linux_amd64_encrypted_expected=219f09181ebe4c21476df68ad1e6f464880a6e9717e03c38b7488a056399f1b7
+  linux_arm64_expected=d15a2915b4a09328dcd0adf818ed7e3ba6dce593ed0fd8beb4f632d0d53015fd
+  linux_arm64_encrypted_expected=cee67a1578e3181027193e789d7778c14da2174464f6ad6f5b8a2ab2a842c829
   case "$(uname -s)" in
     Darwin)
       os_version="$(sw_vers -productVersion)"
@@ -115,10 +115,10 @@ ccgo_download_install() (
   [[ "$(cat "$bundle/VERSION" 2>/dev/null)" == "$version" && "$(cat "$bundle/ARCH" 2>/dev/null)" == "$architecture" ]] || die 'Package version or architecture does not match.'
   # Its closing line, which names the next step, is shown last.
   closing="$(/bin/bash "$bundle/install.sh")"
-  # The installed ccgo keeps the password for ccgo self-update, read from a
+  # The installed ccgo keeps the password for ccgo update, read from a
   # pipe as above. The installation stands without it; updates then ask.
   if ! printf '%s\n' "$password" | "$base/current/ccgo" __save-download-password >/dev/null 2>&1; then
-    printf 'ccgo | The download password was not saved; ccgo self-update will ask for it.\n' >&2
+    printf 'ccgo | The download password was not saved; ccgo update will ask for it.\n' >&2
   fi
   password=''
   printf '%s\n' "$closing"

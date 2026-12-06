@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.7.1",
+  "version": "0.8.0",
   "platform": "windows-amd64",
-  "url": "https://github.com/kemarachanger/ccgo-downloads/releases/download/v0.7.1/ccgo-0.7.1-windows-amd64.zip.enc",
-  "encrypted_sha256": "a95e689ec9619072d7c540b8c75ae69634fbb6505c509e60796730c804ecbe10",
-  "sha256": "16fd1249ce275d1d02e0ddd481593683b7dd56dab71117d0248471a981afcf66",
+  "url": "https://github.com/kemarachanger/ccgo-downloads/releases/download/v0.8.0/ccgo-0.8.0-windows-amd64.zip.enc",
+  "encrypted_sha256": "2765035dee4a46c6738b6b08f68d0420804854a5c2f0c0f2aa807e3bb4de850c",
+  "sha256": "18ba82c8760b7053e3bbb238951bf40403f8548324f3e0e677ea43d568538f0e",
   "format": "zip"
 }

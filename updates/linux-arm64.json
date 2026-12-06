@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.7.1",
+  "version": "0.8.0",
   "platform": "linux-arm64",
-  "url": "https://github.com/kemarachanger/ccgo-downloads/releases/download/v0.7.1/ccgo-0.7.1-linux-arm64.tar.gz.enc",
-  "encrypted_sha256": "081123fbb482ef29b13d0e3e58086473eb9a187ad15e348c8dffe1b5663b5b50",
-  "sha256": "8abd15e249fa91cbd8015904e88c51943ac17a7d8a161f0bee9c9aab4a90f04d",
+  "url": "https://github.com/kemarachanger/ccgo-downloads/releases/download/v0.8.0/ccgo-0.8.0-linux-arm64.tar.gz.enc",
+  "encrypted_sha256": "cee67a1578e3181027193e789d7778c14da2174464f6ad6f5b8a2ab2a842c829",
+  "sha256": "d15a2915b4a09328dcd0adf818ed7e3ba6dce593ed0fd8beb4f632d0d53015fd",
   "format": "tar.gz"
 }
